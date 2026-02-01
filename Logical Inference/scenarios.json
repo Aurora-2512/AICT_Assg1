@@ -1,0 +1,96 @@
+[
+    {
+        "name": "S1_Today_Normal_Service_Valid",
+        "mode": "TOD",
+        "advisories": {
+        "SEG_TME_XPO_OPEN": true,
+        "SEG_XPO_CGA_OPEN": true,
+        "SEG_TME_XPO_CLOSED": false,
+        "SEG_XPO_CGA_CLOSED": false
+        },
+        "route": {
+        "stations": ["Tanah Merah", "Expo", "Changi Airport"]
+        }
+    },
+
+    {
+        "name": "S2_Today_Segment_Closed_Invalid",
+        "mode": "TOD",
+        "advisories": {
+        "SEG_TME_XPO_OPEN": false,
+        "SEG_TME_XPO_CLOSED": true
+        },
+        "route": {
+        "stations": ["Tanah Merah", "Expo"]
+        }
+    },
+
+    {
+        "name": "S3_Today_Uses_T5_Invalid",
+        "mode": "TOD",
+        "advisories": {},
+        "route": {
+        "stations": ["Paya Lebar", "Changi Terminal 5"]
+        }
+    },
+
+    {
+        "name": "S4_Future_T5_CRL_Valid",
+        "mode": "FUT",
+        "advisories": {
+        "SEG_XPO_CGA_OPEN": true
+        },
+        "route": {
+        "stations": ["Expo", "Changi Terminal 5"]
+        }
+    },
+
+    {
+        "name": "S5_Contradictory_Advisories",
+        "mode": "TOD",
+        "advisories": {
+        "SEG_XPO_CGA_OPEN": true,
+        "SEG_XPO_CGA_CLOSED": true
+        },
+        "route": {
+        "stations": ["Expo", "Changi Airport"]
+        }
+    },
+
+    {
+        "name": "S6_Future_Claims_EWL_Airport_Invalid",
+        "mode": "FUT",
+        "advisories": {
+        "SEG_TME_XPO_OPEN": true
+        },
+        "route": {
+        "edges": [
+            ["Tanah Merah", "Expo", "EWL"]
+        ]
+        }
+    },
+
+    {
+        "name": "S7_Future_Uses_TEL_Airport_Valid",
+        "mode": "FUT",
+        "advisories": {
+        "SEG_TME_XPO_OPEN": true
+        },
+        "route": {
+        "edges": [
+            ["Tanah Merah", "Expo", "TEL"]
+        ]
+        }
+    },
+
+    {
+        "name": "S8_Mode_Contradiction_Invalid",
+        "mode": "TOD",
+        "advisories": {
+        "FUT": true
+        },
+        "route": {
+        "stations": ["Tanah Merah", "Expo"]
+        }
+    }
+]
